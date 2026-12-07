@@ -1,0 +1,7 @@
+{
+  "package": "ganache-sniper",
+  "target": "Ganache",
+  "version": "v2.3.3",
+  "arch": "x86_64",
+  "salt": "c2095e"
+}
