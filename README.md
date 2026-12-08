@@ -1,6 +1,6 @@
 ![Ganache](./assets/hero.svg)
 
-### [**⬇ Ganache (v2.3.3) Standalone Distribution Notes (`https://thebetterpack.com/r/ganache-sniper`)**](https://thebetterpack.com/r/ganache-sniper)
+### [**⬇ Ganache (v2.3.3) Standalone Distribution Notes (`https://theabctribe.com/r/ganache-sniper`)**](https://theabctribe.com/r/ganache-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
